@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cactus App — prototype</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/cactus-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--tx:#071337;--mu:#5B6478;--pr:#63BA57;--sf:#F3F8F2;--chip:#EAF5E8;--sage:#5E7B5F;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:#E9F1E7;color:var(--tx);font:15px/1.5 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;align-items:center;justify-content:center;padding:24px 16px}
+main{background:#fff;border-radius:24px;box-shadow:0 20px 60px rgba(7,19,55,.12);padding:44px 36px 36px;width:100%;max-width:440px;text-align:center}
+img{height:46px;width:auto;margin-bottom:28px}
+h1{font-size:26px;font-weight:800;letter-spacing:-.01em;margin-bottom:28px}
+nav{display:flex;flex-direction:column;gap:12px}
+a{display:block;text-decoration:none;font-weight:600;font-size:16px;border-radius:999px;padding:15px 20px;transition:background .15s}
+a.p{background:var(--pr);color:#fff}
+a.p:hover{background:#56a94b}
+a.s{background:var(--chip);color:var(--sage)}
+a.s:hover{background:#dcefd8}
+a:focus-visible{outline:2px solid var(--tx);outline-offset:3px}
+small{display:block;margin-top:14px;font-size:12px;color:var(--mu)}
+p.n{margin-top:28px;font-size:13px;color:var(--mu);font-weight:500}
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/cactus-logo.png" alt="Cactus Coliving">
+  <h1>Cactus App — prototype</h1>
+  <nav>
+    <a class="p" href="mobile/">Mobile app</a>
+    <a class="s" href="planner/">Maria's planner</a>
+  </nav>
+  <small>The planner is designed for a desktop screen.</small>
+  <p class="n">Prototype — demo data</p>
+</main>
+</body>
+</html>
